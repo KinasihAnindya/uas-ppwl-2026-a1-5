@@ -22,6 +22,6 @@ class DashboardController extends Controller
         $pesananTerbaru = Order::with('user', 'car.brand')->latest()->take(5)->get();
         $notifikasi = $request->user()->notifications()->latest()->take(8)->get();
 
-        return view('admin.dashboard', compact('statistik', 'pesananTerbaru', 'notifikasi'));
+        return view('dashboard', compact('statistik', 'pesananTerbaru', 'notifikasi'));
     }
 }

@@ -33,7 +33,7 @@
     </form>
 </div>
 
-<div class="row g-4">
+<div class="row g-3">
     @forelse ($cars as $car)
         <div class="col-sm-6 col-lg-3">
             <div class="card h-100 shadow-sm border-0">

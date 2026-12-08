@@ -10,7 +10,7 @@ class DashboardController extends Controller
     public function index(Request $request)
     {
         return $request->user()->isAdmin()
-            ? redirect()->route('admin.dashboard')
+            ? redirect()->route('dashboard')
             : redirect()->route('buyer.orders.index');
     }
 
