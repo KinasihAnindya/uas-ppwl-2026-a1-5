@@ -14,9 +14,9 @@
                 @auth
                     @if (auth()->user()->isAdmin())
                         <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle @if(request()->routeIs('admin.')) active @endif" href="#" data-bs-toggle="dropdown">Admin</a>
+                            <a class="nav-link dropdown-toggle @if(request()->routeIs('admin.*')) active @endif" href="#" data-bs-toggle="dropdown">Admin</a> {{-- nomor 2 --}}
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="{{ route('dashboard') }}">Dashboard</a></li>
+                                <li><a class="dropdown-item" href="{{ route('admin.dashboard') }}">Dashboard</a></li> {{-- nomor 2 --}}
                                 <li><a class="dropdown-item" href="{{ route('admin.cars.index') }}">Data Mobil</a></li>
                                 <li><a class="dropdown-item" href="{{ route('admin.brands.index') }}">Merek</a></li>
                                 <li><a class="dropdown-item" href="{{ route('admin.orders.index') }}">Pesanan</a></li>

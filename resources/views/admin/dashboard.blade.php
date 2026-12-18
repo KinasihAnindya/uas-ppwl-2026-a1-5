@@ -13,7 +13,8 @@
         ['Mobil tersedia', $statistik['tersedia'], 'bi-check-circle', 'success', route('admin.cars.index', ['status' => 'tersedia'])],
         ['Pesanan menunggu', $statistik['pesanan_baru'], 'bi-hourglass-split', 'warning', route('admin.orders.index', ['status' => 'Pending'])],
         ['Jumlah buyer', $statistik['buyer'], 'bi-people', 'info', route('admin.users.index', ['role' => 'buyer'])],
-    ] as [$label, $nilai, $ikon, $warna, $url])
+        ['Total Nilai Mobil Tersedia', rupiah($statistik['nilai_tersedia']), 'bi-cash-stack', 'secondary', route('admin.cars.index', ['status' => 'tersedia'])],
+    ] as [$label, $nilai, $ikon, $warna, $url]) {{-- Nomor 3 --}}
         <div class="col-6 col-lg-3">
             <a href="{{ $url }}" class="card border-0 shadow-sm text-decoration-none h-100">
                 <div class="card-body d-flex align-items-center gap-3">
